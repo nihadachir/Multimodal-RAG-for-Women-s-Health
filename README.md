@@ -14,8 +14,9 @@ It uses PDF documents and images (charts, figures) to answer questions with cont
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/nihadachir/Multimodal-RAG-for-Women-s-Health.git
 cd Multimodal_RAG
 python -m venv .venv
 source .venv/bin/activate  # or .venv\Scripts\activate on Windows
 pip install -r requirements.txt
+
